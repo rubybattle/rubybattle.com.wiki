@@ -13,15 +13,6 @@ alias dc-start='dc-up && dc-logs'
 alias dc-up='docker-compose up -d'
 ```
 
-## upgrading `rails`
-```bash
-docker-compose run --rm web bundle update rails
-```
-change gem file to rails newest version
-```bash
-docker-compose build
-```
-
 # setup:
  1. 100% works un MacOSX and Linux, but not so sure about Windows
  2. pull from repo
